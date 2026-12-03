@@ -155,9 +155,9 @@ function renderGameOver(state) {
     '<h2>Game over!</h2>' +
     '<p class="final-score">Final score: <strong>' + state.score + '</strong></p>' +
     '<ul class="final-stats">' +
-    '<li>Rounds solved: <strong>' + state.roundsSolved + ' / ' + CONFIG.roundsPerGame + '</strong></li>' +
-    '<li>Best streak: <strong>' + state.bestStreak + '</strong> round' + (state.bestStreak === 1 ? '' : 's') + '</li>' +
-    '<li>Best score: <strong>' + best + '</strong></li>' +
+    '<li><span>Rounds solved:</span><strong>' + state.roundsSolved + ' / ' + CONFIG.roundsPerGame + '</strong></li>' +
+    '<li><span>Best streak:</span><strong>' + state.bestStreak + ' round' + (state.bestStreak === 1 ? '' : 's') + '</strong></li>' +
+    '<li><span>Best score:</span><strong>' + best + '</strong></li>' +
     '</ul>' +
     '<p class="over-note">Ten compound words, welded. Play again with a new seed for a fresh order.</p>' +
     '<button class="big-btn" data-action="restart">Play again</button>' +
