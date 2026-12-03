@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WORDWELD — unscramble two words, weld them into one</title>
+<meta name="description" content="WORDWELD: unscramble two words, then weld them into one compound word. An original word game.">
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<div id="app">
+  <header id="hud" class="hud-hidden">
+    <span id="hud-round">WORDWELD</span>
+    <span id="hud-stage"></span>
+    <span id="hud-score">Score 0</span>
+    <span id="hud-streak">Streak ×1 (0)</span>
+    <div id="timer">
+      <div id="timer-bar"><div id="timer-fill"></div></div>
+      <span id="timer-text">30s</span>
+    </div>
+  </header>
+  <main id="screen"></main>
+</div>
+<script src="src/config.js"></script>
+<script src="src/random.js"></script>
+<script src="src/words.js"></script>
+<script src="src/state.js"></script>
+<script src="src/render.js"></script>
+<script src="src/input.js"></script>
+<script src="src/shots.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
